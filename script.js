@@ -342,25 +342,25 @@ const projectsData = {
     },
     weather: {
         titleKey: "weatherTitle",
-        videoUrl: "Videos/weather pro.mp4",
+        videoUrl: "https://res.cloudinary.com/uwyfgs0p/video/upload/v1796767606/weather_pro.mp4",
         githubUrl: "https://github.com/bntarek44/Weather_App.git"
     },
 
     chat: {
         titleKey: "chatTitle",
-        videoUrl: "Videos/chattng.mp4",
+        videoUrl: "https://res.cloudinary.com/uwyfgs0p/video/upload/v1796767534/chattng.mp4",
         githubUrl: "https://github.com/bntarek44/Chatting-Pro.git"
     },
 
     auth: {
         titleKey: "authTitle",
-        videoUrl: "Videos/USER pro.mp4",
+        videoUrl: "https://res.cloudinary.com/uwyfgs0p/video/upload/v1796767929/USER_pro.mp4",
         githubUrl: "https://github.com/bntarek44/Auth-pro.git"
     },
 
     crud: {
         titleKey: "crudTitle",
-        videoUrl: "Videos/CRUDs.mp4",
+        videoUrl: "https://res.cloudinary.com/uwyfgs0p/video/upload/v1796767859/CRUDs.mp4",
         githubUrl: "https://github.com/bntarek44/CRUD-pro.git"
     }
 };
