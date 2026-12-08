@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+   <link rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+      <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- NavBar -->
+    <nav class="navbar">
+
+        <div class="logo">
+            <img src="./Images/IMG-20261029-WA0038.jpg" alt="My Profile">
+        </div>
+
+        <ul class="nav-links" id="navLinks">
+
+            <li>
+                <a href="#home" >
+                    <i class="bi bi-house-fill"></i>
+                   <span data-key="home"> Home</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="#projects" >
+                    <i class="bi bi-grid"></i>
+                   <span data-key="projects">Projects</span> 
+                </a>
+            </li>
+
+            <li>
+                <a href="#about" >
+                    <i class="bi bi-person"></i>
+                    <span data-key="about">About</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="#skills" >
+                    <i class="bi bi-code-slash"></i>
+                    <span data-key="skills">Skills</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="#contact" >
+                    <i class="bi bi-envelope"></i>
+                   <span data-key="contact">data-key="contact"</span> 
+                </a>
+            </li>
+
+        </ul>
+        
+        <div class="nav-actions">
+
+
+
+
+
+           <div class="theme-switcher">
+                <button id="themeToggle" class="theme-option">
+                    <i class="bi bi-sun-fill"></i>
+                </button>
+
+                <button id="themeToggleMoon" class="theme-option">
+                    <i class="bi bi-moon-fill"></i>
+                </button>
+            </div>
+
+
+
+
+
+
+
+            <div class="language-switcher">
+                <button class="language-btn" id="languageBtn">
+                    <i class="bi bi-globe2"></i>
+                    <span id="currentLanguage">English</span>
+                    <i class="bi bi-chevron-down"></i>
+                </button>
+
+                <div class="language-menu" id="languageMenu">
+                    <button onclick="setLanguage('en'); languageMenu.classList.remove('show')">
+                        English
+                    </button>
+
+                    <button onclick="setLanguage('ar'); languageMenu.classList.remove('show')">
+                        العربية
+                    </button>
+                </div>
+            </div>
+
+            <button id="menuToggle" class="menu-toggle">
+                <i class="bi bi-list"></i>
+            </button>
+
+        </div>
+
+
+
+    </nav>
+
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+
+        <div class="hero-container">
+
+            <!-- Hero Content -->
+            <div class="hero-content">
+
+                <h1>
+                    <span data-key="heroTitleFirst"></span>
+                    <span class="highlight-text" data-key="heroTitleHighlight"></span>
+                </h1>
+
+                <div class="hero-divider"></div>
+
+                <p data-key="heroDescription">
+                    مطور يركز على بناء تطبيقات ويب عملية..
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#projects" class="hero-btn primary-btn">
+                        <i class="bi bi-rocket-fill"></i>
+                        <span data-key="exploreProjects">Explore My Projects</span>
+                        <i class="bi bi-chevron-right"></i>
+                    </a>
+
+                    <a href="#about" class="hero-btn secondary-btn">
+                        <i class="bi bi-person-fill"></i>
+                        <span data-key="aboutMe">About Me</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Hero Visual -->
+            <div class="hero-visual">
+
+                <!-- Background Cards -->
+                <div class="visual-card-back back-one"></div>
+                <div class="visual-card-back back-two"></div>
+
+                <!-- Orbit Decoration -->
+                <div class="visual-orbit">
+                    <span class="orbit-dot dot-one"></span>
+                </div>
+
+                <div class="visual-orbit orbit-second">
+                    <span class="orbit-dot dot-second"></span>
+                </div>
+
+
+                <!-- Main Project Card -->
+                <div class="project-card">
+
+                    <!-- Card Header -->
+                    <div class="project-card-header">
+
+                        <div class="project-logo">
+                            <i class="bi bi-people-fill"></i>
+                        </div>
+
+                        <div class="project-info">
+                            <h3 data-key="projectName">KnowMe</h3>
+                            <p data-key="projectTagline">• Quiz • Compare • Connect</p>
+                        </div>
+
+                        <span class="project-status" >
+                            <span data-key="projectStatus">Live Project</span>
+                            <span class="status-dot"></span>
+                        </span>
+
+                    </div>
+
+
+                    <!-- Project Showcase -->
+                    <div class="project-showcase">
+
+                        <!-- Questions -->
+                        <div class="quiz-preview">
+
+                            <div class="quiz-option selected">
+                                <span class="option-dot">
+                                    <i class="bi bi-check-lg"></i>
+                                </span>
+                                <span data-key="quizOptionOne">Option One</span>
+                                <i class="bi bi-check2 answer-check"></i>
+                            </div>
+
+                            <div class="quiz-option">
+                                <span class="option-dot"></span>
+                                <span data-key="quizOptionTwo">Option Two</span>
+                            </div>
+
+                            <div class="quiz-option">
+                                <span class="option-dot"></span>
+                                <span data-key="quizOptionThree">Option Three</span>
+                            </div>
+
+                        </div>
+
+
+                        <!-- Brain Visual -->
+                        <div class="brain-visual">
+
+                            <!-- Dark Mode Brain -->
+                            <svg class="brain-svg brain-dark" viewBox="0 0 160 180" fill="none">
+
+                                <path d="M77 20 C66 10 51 15 47 29 C33 24 23 38 28 51 C15 60 19 76 29 85 C18 99 27 113 41 117 C39 132 53 143 66 135 C72 144 78 140 80 132 V25 C80 22 79 20 77 20Z"/>
+                                <path d="M83 20 C94 10 109 15 113 29 C127 24 137 38 132 51 C145 60 141 76 131 85 C142 99 133 113 119 117 C121 132 107 143 94 135 C88 144 82 140 80 132 V25 C80 22 81 20 83 20Z"/>
+
+                                <path d="M80 17 V139"/>
+
+                                <path d="M47 35 C35 38 38 51 49 54 C57 57 57 63 52 68"/>
+                                <path d="M29 73 C39 68 49 76 47 86"/>
+                                <path d="M40 106 C49 98 59 105 58 115"/>
+                                <path d="M59 27 C66 32 64 42 58 45"/>
+                                <path d="M62 82 C69 76 75 83 70 90"/>
+                                <path d="M113 35 C125 38 122 51 111 54 C103 57 103 63 108 68"/>
+                                <path d="M131 73 C121 68 111 76 113 86"/>
+                                <path d="M120 106 C111 98 101 105 102 115"/>
+                                <path d="M101 27 C94 32 96 42 102 45"/>
+                                <path d="M98 82 C91 76 85 83 90 90"/>
+
+                            </svg>
+
+
+                            <!-- Light Mode Brain -->
+                            <svg class="brain-svg brain-light" viewBox="0 0 160 180" fill="none">
+
+                                <path d="M77 20 C66 10 51 15 47 29 C33 24 23 38 28 51 C15 60 19 76 29 85 C18 99 27 113 41 117 C39 132 53 143 66 135 C72 144 78 140 80 132 V25 C80 22 79 20 77 20Z"/>
+                                <path d="M83 20 C94 10 109 15 113 29 C127 24 137 38 132 51 C145 60 141 76 131 85 C142 99 133 113 119 117 C121 132 107 143 94 135 C88 144 82 140 80 132 V25 C80 22 81 20 83 20Z"/>
+
+                                <path d="M80 17 V139"/>
+
+                                <path d="M47 35 C35 38 38 51 49 54 C57 57 57 63 52 68"/>
+                                <path d="M29 73 C39 68 49 76 47 86"/>
+                                <path d="M40 106 C49 98 59 105 58 115"/>
+                                <path d="M59 27 C66 32 64 42 58 45"/>
+                                <path d="M62 82 C69 76 75 83 70 90"/>
+                                <path d="M113 35 C125 38 122 51 111 54 C103 57 103 63 108 68"/>
+                                <path d="M131 73 C121 68 111 76 113 86"/>
+                                <path d="M120 106 C111 98 101 105 102 115"/>
+                                <path d="M101 27 C94 32 96 42 102 45"/>
+                                <path d="M98 82 C91 76 85 83 90 90"/>
+
+                            </svg>
+
+
+                            <div class="brain-rays">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Technologies -->
+                    <div class="project-tech">
+
+                        <div class="tech-item">
+                            <i class="devicon-bootstrap-plain colored"></i>
+                        </div>
+
+                        <div class="tech-item">
+                            <i class="devicon-javascript-plain colored"></i>
+                        </div>
+
+                        <div class="tech-item">
+                            <i class="devicon-mongodb-plain colored"></i>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+   
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section">
+
+        <div class="projects-container">
+
+            <!-- Featured Project: KnowMe -->
+            <div class="featured-project">
+
+                <!-- Project Image -->
+                <div class="featured-project-image">
+                    <img
+                        id="knowmeImage"
+                        src="Images/مسابقة مرحة مع الأصدقاء.png"
+                        alt="KnowMe Friends Quiz"
+                    >
+                </div>
+
+                <!-- Project Information -->
+                <div class="featured-project-info">
+
+                    <span class="project-label" data-key="featuredProject">
+                        Featured Project
+                    </span>
+
+                    <h3 data-key="projectName">KnowMe</h3>
+
+                    <p data-key="knowmeDescription">
+                        An interactive platform that challenges friends
+                        to discover how well they know each other.
+                    </p>
+
+                    <!-- Technologies -->
+                    <div class="project-technologies">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>Bootstrap</span>
+                        <span>Node.js</span>
+                        <span>MongoDB</span>
+                    </div>
+
+                    <!-- Project Links -->
+                    <div class="project-links">
+                        <a href="#"
+                            class="project-live-btn"
+                            data-project="knowme"
+                            target="_blank"
+                            rel="noopener noreferrer">
+
+                            <i class="bi bi-box-arrow-up-right"></i>
+                            <span data-key="liveDemo">Live Demo</span>
+
+                        </a>
+
+                        <a href="#" class="project-github-btn"
+                            data-project="knowme"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                            <i class="bi bi-github"></i>
+                            <span data-key="sourceCode">Source Code</span>
+                        </a>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Other Projects -->
+            <div class="other-projects">
+
+                <!-- API Project One -->
+              
+                <div class="project-card section2-project-card">
+
+                    <div class="project-card-header">
+
+                        <div class="project-icon">
+                            <i class="bi bi-cloud-sun-fill"></i>
+                        </div>
+
+                        <span class="project-type">API</span>
+
+                    </div>
+
+                    <div class="project-card-info">
+
+                        <h3 data-key="weatherTitle">Weather API</h3>
+
+                        <p data-key="weatherDescription">
+                            An API that provides weather information for different locations.
+                        </p>
+
+                    </div>
+
+                    <!-- Technologies -->
+                    <div class="project-technologies">
+                        <span>Node.js</span>
+                        <span>Express</span>
+                    </div>
+
+                    <!-- Project Actions -->
+                    <div class="project-card-actions">
+
+                        <a href="#" class="project-github-btn" data-project="weather" target="_blank" rel="noopener noreferrer">
+                            <i class="bi bi-github"></i>
+                            <span data-key="sourceCode">Source Code</span>
+                        </a>
+
+                       <button
+                            type="button"
+                            class="project-video-btn"
+                            data-project="weather"
+                        >
+                            <i class="bi bi-play-circle"></i>
+                            <span data-key="watchDemo">Watch Demo</span>
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- API Project Two -->
+              
+                <div class="project-card section2-project-card">
+
+                    <div class="project-card-header">
+
+                        <div class="project-icon">
+                            <i class="bi bi-chat-dots-fill"></i>
+                        </div>
+
+                        <span class="project-type">API</span>
+
+                    </div>
+
+                    <div class="project-card-info">
+
+                        <h3 data-key="chatTitle">Real-Time Chat</h3>
+
+                        <p data-key="chatDescription">
+                            A real-time messaging application that allows users to communicate instantly.
+                        </p>
+
+                    </div>
+
+                    <!-- Technologies -->
+                    <div class="project-technologies">
+                        <span>Node.js</span>
+                        <span>Socket.IO</span>
+                    </div>
+
+                    <!-- Project Actions -->
+                    <div class="project-card-actions">
+
+                        <a href="#" class="project-github-btn" data-project="chat" target="_blank" rel="noopener noreferrer">
+                            <i class="bi bi-github"></i>
+                            <span data-key="sourceCode">Source Code</span>
+                        </a>
+
+                        <button type="button" class="project-video-btn"  data-project="chat">
+                            <i class="bi bi-play-circle"></i>
+                            <span data-key="watchDemo">Watch Demo</span>
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                 <!-- API Project three -->
+               
+                <div class="project-card section2-project-card">
+
+                    <div class="project-card-header">
+
+                        <div class="project-icon">
+                            <i class="bi bi-shield-lock-fill"></i>
+                        </div>
+
+                        <span class="project-type">API</span>
+
+                    </div>
+
+                    <div class="project-card-info">
+
+                        <h3 data-key="authTitle">Authentication System</h3>
+
+                        <p data-key="authDescription">
+                            A secure system for user registration and login.
+                        </p>
+
+                    </div>
+
+                    <!-- Technologies -->
+                    <div class="project-technologies">
+                        <span>Node.js</span>
+                        <span>MongoDB</span>
+                    </div>
+
+                    <!-- Project Actions -->
+                    <div class="project-card-actions">
+
+                        <a href="#" class="project-github-btn" data-project="auth" target="_blank" rel="noopener noreferrer">
+                            <i class="bi bi-github"></i>
+                            <span data-key="sourceCode">Source Code</span>
+                        </a>
+
+                        <button type="button" class="project-video-btn"  data-project="auth">
+                            <i class="bi bi-play-circle"></i>
+                            <span data-key="watchDemo">Watch Demo</span>
+                        </button>
+
+                    </div>
+
+                </div>
+
+                 <!-- API Project four -->
+                
+                <div class="project-card section2-project-card">
+
+                    <div class="project-card-header">
+
+                        <div class="project-icon">
+                            <i class="bi bi-book-half"></i>
+                        </div>
+
+                        <span class="project-type">API</span>
+
+                    </div>
+
+                    <div class="project-card-info">
+
+                        <h3 data-key="crudTitle">CRUD Operations API</h3>
+
+                        <p data-key="crudDescription">
+                            An API that allows users to manage their personal book collections, including adding, viewing, updating, and deleting books.
+                        </p>
+
+                    </div>
+
+                    <!-- Technologies -->
+                    <div class="project-technologies">
+                        <span>Node.js</span>
+                        <span>MongoDB</span>
+                    </div>
+
+                    <!-- Project Actions -->
+                    <div class="project-card-actions">
+
+                        <a href="#" class="project-github-btn" data-project="crud" target="_blank" rel="noopener noreferrer">
+                            <i class="bi bi-github"></i>
+                            <span data-key="sourceCode">Source Code</span>
+                        </a>
+
+                        <button type="button" class="project-video-btn"  data-project="crud">
+                            <i class="bi bi-play-circle"></i>
+                            <span data-key="watchDemo">Watch Demo</span>
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+      
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- Project Preview Modal -->
+    <div class="project-modal" id="projectModal">
+
+        <div class="project-modal-content">
+
+            <!-- Modal Header -->
+            <div class="project-modal-header">
+
+                <h3 id="modalTitle">Project Name</h3>
+
+                <button type="button" id="closeModal">
+                    <i class="bi bi-x-lg"></i>
+                </button>
+
+            </div>
+
+            <!-- Modal Body -->
+            <div class="project-modal-body" id="modalBody">
+
+                <!-- Content will be added using JavaScript -->
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+  
